@@ -28,6 +28,12 @@ Vitest · Playwright · Docker · Linux · TypeScript (lerne ich gerade)
 - [bitaxe-…](https://github.com/Dan-the-Grubaer/…): kleiner TypeScript-Dienst rund um den Bitaxe
 -->
 
-Die meisten Kundenprojekte sind privat. Gern zeige ich sie im Gespräch.
+**Live im Einsatz**
+
+- [geislerhof-tux.at](https://www.geislerhof-tux.at): zweisprachige Website für einen Gasthof in Tux
+  (Next.js, Deutsch/Englisch)
+- [mg2-bistro.at](https://www.mg2-bistro.at): Website für ein Bistro mit Konditorei am Achensee (Astro)
+
+Der Code meiner Kundenprojekte ist privat. Gern zeige ich ihn im Gespräch.
 
 📫 [grubaer.com](https://www.grubaer.com) · daniel@grubaer.com
