@@ -1,4 +1,4 @@
-## Hallo, ich bin Daniel 👋
+## Hallo, ich bin Daniel
 
 Webentwickler aus Maurach am Achensee, Tirol. Ich komme aus der Hotellerie: rund 20 Jahre an
 Rezeption, im Restaurant und als Geschäftsführer. 2022 habe ich am WIFI Tirol die Ausbildung zum
