@@ -21,7 +21,7 @@ Vitest · Playwright · Docker · Linux · TypeScript (lerne ich gerade)
 **Projekte zum Anschauen**
 
 - [alpinio-v1](https://github.com/Dan-the-Grubaer/alpinio-v1): erste Version meiner Hotelverwaltung
-  (Node.js, Express, MongoDB/Mongoose), mit ehrlicher Liste, was ich heute anders machen würde
+  (Node.js, Express, MongoDB/Mongoose), mit einer Liste, was ich heute anders machen würde
 <!-- Weitere Einträge, sobald die Repos öffentlich sind:
 - [grubaer-projektuebersicht](https://github.com/Dan-the-Grubaer/grubaer-projektuebersicht): internes Tool
   (Next.js, Prisma, PostgreSQL), mit KI-Agents umgesetzt über Spezifikation, ADRs, Reviews und Tests
