@@ -1,10 +1,10 @@
 ## Hallo, ich bin Daniel
 
-Webentwickler aus Maurach am Achensee, Tirol. Ich komme aus der Hotellerie: rund 20 Jahre an
+Webentwickler aus Maurach am Achensee, Tirol. Ich komme aus der Hotellerie: rund 25 Jahre an
 Rezeption, im Restaurant und als Geschäftsführer. 2022 habe ich am WIFI Tirol die Ausbildung zum
 Software Developer JavaScript gemacht. Seit 2025 entwickle ich mit
 [Grubaer WebDev](https://www.grubaer.com) Websites und Web-Apps für Betriebe in Tirol und betreibe
-die Server dafür selbst.
+die Server zum Teil dafür selbst.
 
 **Woran ich arbeite**
 
